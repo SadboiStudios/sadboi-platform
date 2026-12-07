@@ -1,10 +1,9 @@
 {
-  "projectId": "sadboi-platform",
-  "appId": "1:255196248697:web:24c5f6382a3b866712f2a8",
-  "storageBucket": "sadboi-platform.firebasestorage.app",
-  "apiKey": "AIzaSyCxowHchinvSTGB7NCspXnToSGepaHIeLc",
-  "authDomain": "sadboi-platform.firebaseapp.com",
-  "messagingSenderId": "255196248697",
-  "projectNumber": "255196248697",
-  "version": "2"
+  "projectId": "sadboistudios-5fa77",
+  "appId": "1:572936394054:web:ddb066f2b4a74162c4c147",
+  "storageBucket": "sadboistudios-5fa77.firebasestorage.app",
+  "apiKey": "AIzaSyAH59RHLqAYlYEHOiBmgC3M_JvwFZ5psyo",
+  "authDomain": "sadboistudios-5fa77.firebaseapp.com",
+  "messagingSenderId": "572936394054",
+  "projectNumber": "572936394054"
 }

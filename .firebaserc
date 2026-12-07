@@ -1,5 +1,8 @@
 {
   "projects": {
-    "default": "sadboi-platform"
-  }
+    "default": "sadboi-platform",
+    "production": "sadboistudios-5fa77"
+  },
+  "targets": {},
+  "etags": {}
 }

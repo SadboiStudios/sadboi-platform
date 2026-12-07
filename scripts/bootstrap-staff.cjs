@@ -10,8 +10,8 @@ const { getFirestore, FieldValue } = fromWeb("firebase-admin/firestore");
   if (!emulator && !process.argv.includes("--live")) throw new Error("Pass --emulator or --live explicitly.");
   if (emulator && (process.env.FIRESTORE_EMULATOR_HOST !== "127.0.0.1:8080" || process.env.FIREBASE_AUTH_EMULATOR_HOST !== "127.0.0.1:9099")) throw new Error("Local emulator hosts are required.");
   if (!emulator && (process.env.FIRESTORE_EMULATOR_HOST || process.env.FIREBASE_AUTH_EMULATOR_HOST)) throw new Error("Remove emulator variables for live bootstrap.");
-  const db = getFirestore(initializeApp({ projectId: emulator ? "demo-sadboi-platform" : "sadboi-platform", ...(emulator ? {} : {credential: applicationDefault()}) }));
-  for (const email of ["ozzykam@gmail.com", "sadboiillustration@gmail.com"]) {
+  const db = getFirestore(initializeApp({ projectId: emulator ? "demo-sadboi-platform" : "sadboistudios-5fa77", ...(emulator ? {} : {credential: applicationDefault()}) }));
+  for (const email of ["aziz.kamara@outlook.com", "sadboi@sadboistudios.com"]) {
     const ref = db.doc("businesses/sadboi/staffInvites/" + createHash("sha256").update(email).digest("hex"));
     const outcome = await db.runTransaction(async tx => {
       if ((await tx.get(ref)).exists) return "already provisioned; unchanged";
